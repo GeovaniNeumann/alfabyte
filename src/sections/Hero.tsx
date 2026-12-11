@@ -68,7 +68,7 @@ export function Hero() {
             fetchPriority="high"
             className="absolute -top-10 left-1/2 w-[85%] -translate-x-1/2 opacity-15 blur-[1px]"
           />
-          <div className="animate-float relative rounded-3xl border border-white/10 bg-white/[0.06] p-6 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-7">
+          <div className="relative rounded-3xl border border-white/10 bg-white/[0.06] p-6 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-7">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-slate-400">Painel da sua TI</p>
